@@ -15,3 +15,6 @@ Thumbs.db
 
 # Editor settings that are specific to a user
 .vscode/
+
+#testing
+tests/whitebox_runner.php
