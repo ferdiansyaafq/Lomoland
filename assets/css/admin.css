@@ -1,0 +1,47 @@
+/* assets/css/admin.css — Manajemen Produk (UI-003) & Modal Update Produk (UI-004) */
+.theme-admin .page-title { font-size: 32px; font-weight: 400; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 24px; }
+.stat { padding: 22px 26px; }
+.stat span   { display: block; font-size: 13.5px; color: var(--muted); font-weight: 600; }
+.stat strong { display: block; font-size: 32px; font-weight: 800; color: var(--navy); margin-top: 8px; }
+
+.table-toolbar {
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.table-toolbar .search { width: 420px; max-width: 100%; }
+.table-toolbar .search input { background: var(--input-bg); border-color: transparent; padding-top: 11px; padding-bottom: 11px; font-size: 13.5px; }
+.table-toolbar .search input:focus { background: var(--white); border-color: var(--blue); }
+
+.theme-admin .table thead th { padding: 16px 24px; font-size: 12px; }
+.theme-admin .table tbody td { padding: 16px 24px; font-size: 14.5px; }
+.theme-admin .table-foot { padding: 16px 24px; font-size: 13.5px; }
+
+.product-cell { display: flex; align-items: center; gap: 12px; }
+.thumb {
+    width: 42px; height: 42px; border-radius: 9px; background: #F8FAFC;
+    border: 1px solid var(--border); padding: 4px;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.thumb img { max-height: 100%; object-fit: contain; }
+.actions { display: inline-flex; align-items: center; gap: 8px; }
+
+.table-foot { padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; }
+.pagination { display: inline-flex; align-items: center; gap: 6px; }
+.page-btn {
+    width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--white); color: #475569; font-weight: 700; font-size: 12.5px;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+.page-btn:hover    { border-color: var(--blue); color: var(--blue); }
+.page-btn.active   { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.page-btn.disabled { opacity: 0.4; pointer-events: none; }
+
+@media (max-width: 900px) {
+    .stats { grid-template-columns: 1fr; }
+}
