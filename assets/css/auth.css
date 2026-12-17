@@ -1,0 +1,122 @@
+/* assets/css/auth.css — Halaman Login (UI-001) & Daftar Akun (UI-002) */
+.theme-auth { background: var(--white); }
+.auth { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+
+.auth-side {
+    background: linear-gradient(145deg, #1E3FA8 0%, #15398F 44%, #0E5C8B 100%);
+    color: var(--white);
+    padding: clamp(36px, 3.2vw, 56px) clamp(48px, 4.8vw, 84px) 28px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+.auth-brand { display: flex; align-items: center; gap: 14px; }
+.auth-brand .brand-logo { width: clamp(44px, 3.1vw, 56px); height: clamp(44px, 3.1vw, 56px); border-radius: 12px; }
+.auth-brand .brand-logo .ic { width: 24px; height: 24px; }
+.auth-brand .brand-text strong { color: var(--white); font-size: clamp(19px, 1.45vw, 24px); letter-spacing: 0.03em; }
+.auth-brand .brand-text small  { color: rgba(255, 255, 255, 0.78); font-size: clamp(12.5px, 0.95vw, 15px); margin-top: 2px; }
+
+.auth-headline {
+    margin-top: clamp(44px, 4.2vw, 72px);
+    font-size: clamp(48px, 4.1vw, 68px);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -0.025em;
+}
+.auth-headline-sm { font-size: clamp(44px, 3.8vw, 62px); }
+.hl-soft { color: #93C5FD; }
+.auth-lead {
+    margin-top: clamp(16px, 1.4vw, 24px);
+    max-width: clamp(460px, 36vw, 640px);
+    font-size: clamp(17px, 1.38vw, 23px);
+    color: rgba(255, 255, 255, 0.86);
+    line-height: 1.55;
+}
+.auth-hero {
+    width: 100%;
+    max-width: clamp(460px, 38vw, 660px);
+    margin: auto auto 22px;
+    filter: drop-shadow(0 24px 26px rgba(4, 18, 52, 0.45));
+    object-fit: contain;
+    user-select: none;
+    pointer-events: none;
+}
+.auth-foot {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: clamp(13px, 0.95vw, 15.5px);
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.auth-panel {
+    background: var(--white);
+    padding: 36px clamp(44px, 4.5vw, 76px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+.auth-version {
+    position: absolute;
+    top: 28px;
+    right: 40px;
+    font-size: clamp(13px, 0.9vw, 15px);
+    font-weight: 600;
+    color: var(--muted);
+}
+.auth-form-wrap { width: 100%; max-width: clamp(480px, 38vw, 680px); margin: auto; }
+.auth-panel .field { margin-bottom: clamp(18px, 1.4vw, 24px); }
+.auth-panel .field label { font-size: clamp(14px, 1.02vw, 17px); margin-bottom: 8px; }
+.auth-panel .field-hint { font-size: clamp(13px, 0.92vw, 15px); }
+.auth-panel .input-icon > .ic { left: 16px; width: 19px; height: 19px; }
+.auth-panel .input-icon input {
+    padding: clamp(14px, 1.05vw, 18px) 48px;
+    font-size: clamp(14.5px, 1.05vw, 17px);
+    border-radius: 11px;
+    border-color: transparent;
+}
+.auth-panel .input-icon input:focus { border-color: var(--blue); }
+.auth-panel .toggle-pass { right: 14px; }
+.auth-panel .btn-lg {
+    padding: clamp(14px, 1.05vw, 18px) 24px;
+    font-size: clamp(15px, 1.1vw, 18px);
+    border-radius: 11px;
+    margin-top: 6px;
+}
+
+.auth-heading { display: flex; align-items: center; gap: 16px; margin-bottom: clamp(22px, 1.8vw, 30px); }
+.auth-heading-icon {
+    width: clamp(50px, 3.6vw, 62px);
+    height: clamp(50px, 3.6vw, 62px);
+    border-radius: 50%;
+    background: var(--blue-pill);
+    color: var(--blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.auth-title      { font-size: clamp(30px, 2.35vw, 40px); font-weight: 800; color: var(--text); }
+.auth-title-navy { color: var(--navy); }
+.auth-sub        { color: var(--muted); font-size: clamp(14.5px, 1.05vw, 18px); margin-top: 5px; margin-bottom: clamp(24px, 2vw, 34px); }
+.auth-heading .auth-sub { margin-bottom: 0; }
+.auth-switch { text-align: center; margin-top: clamp(18px, 1.4vw, 24px); font-size: clamp(14.5px, 1.05vw, 17px); font-weight: 600; color: var(--text); }
+.auth-switch a { color: var(--blue); font-weight: 700; }
+.auth-switch a:hover { text-decoration: underline; }
+.auth-copy {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: clamp(13px, 0.9vw, 15px);
+    color: var(--muted);
+}
+
+@media (max-width: 900px) {
+    .auth { grid-template-columns: 1fr; }
+    .auth-side { display: none; }
+}
