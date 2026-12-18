@@ -45,3 +45,20 @@
 @media (max-width: 900px) {
     .stats { grid-template-columns: 1fr; }
 }
+@media (max-width: 680px) {
+    .theme-admin .page-title { font-size: 24px; }
+    .theme-admin .page-head > .btn { width: 100%; }
+    .stats { gap: 10px; margin-bottom: 16px; }
+    .stat { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; }
+    .stat span { font-size: 13px; }
+    .stat strong { font-size: 20px; margin-top: 0; text-align: right; }
+    .table-toolbar { padding: 14px 16px; }
+    .table-toolbar .search { width: 100%; }
+    .table-foot { flex-direction: column; gap: 12px; padding: 14px 16px; text-align: center; }
+    .theme-admin .table-responsive .actions { display: flex; width: 100%; gap: 8px; }
+    .theme-admin .table-responsive .actions > .btn-edit,
+    .theme-admin .table-responsive .actions > form { flex: 1; }
+    .theme-admin .table-responsive .actions > form .btn-delete { width: 100%; }
+    .theme-admin .table-responsive .actions .btn-xs { justify-content: center; padding: 9px 12px; font-size: 12.5px; }
+    .theme-admin .table-responsive .product-cell { width: 100%; }
+}

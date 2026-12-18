@@ -190,7 +190,7 @@
     </div>
     <div class="card table-card">
         <div class="table-scroll">
-            <table class="table">
+            <table class="table table-responsive">
                 <thead>
                     <tr>
                         <th>Kode Transaksi</th>
@@ -207,12 +207,12 @@
                 <?php endif; ?>
                 <?php foreach ($riwayat as $r): ?>
                     <tr>
-                        <td class="fw-bold text-navy mono">#<?= e($r['kode_transaksi']) ?></td>
-                        <td class="fw-semibold text-navy"><?= e($r['nama_penerima']) ?></td>
-                        <td class="center"><span class="pill pill-blue"><?= e($r['nama_metode']) ?></span></td>
-                        <td class="center fw-bold text-navy"><?= rupiah($r['total']) ?></td>
-                        <td class="center"><span class="pill pill-green"><?= e($r['status_transaksi']) ?></span></td>
-                        <td class="center"><a class="btn-xs btn-edit" href="<?= hal('transaksi', ['detail' => $r['kode_transaksi']]) ?>">Detail</a></td>
+                        <td class="fw-bold text-navy mono" data-label="Kode Transaksi">#<?= e($r['kode_transaksi']) ?></td>
+                        <td class="fw-semibold text-navy" data-label="Penerima"><?= e($r['nama_penerima']) ?></td>
+                        <td class="center" data-label="Ekspedisi"><span class="pill pill-blue"><?= e($r['nama_metode']) ?></span></td>
+                        <td class="center fw-bold text-navy" data-label="Total"><?= rupiah($r['total']) ?></td>
+                        <td class="center" data-label="Status"><span class="pill pill-green"><?= e($r['status_transaksi']) ?></span></td>
+                        <td class="center" data-label="Aksi"><a class="btn-xs btn-edit" href="<?= hal('transaksi', ['detail' => $r['kode_transaksi']]) ?>">Detail</a></td>
                     </tr>
                 <?php endforeach; ?>
                 </tbody>

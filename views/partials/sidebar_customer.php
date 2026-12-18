@@ -8,14 +8,18 @@ $menu = [
     'profil'    => ['Profil', 'user', hal('profil')],
 ];
 ?>
-<aside class="sidebar">
-    <a class="brand" href="<?= hal('beranda') ?>">
-        <span class="brand-logo"><?= icon('camera', 20) ?></span>
-        <span class="brand-text">
-            <strong>LOMOLAND</strong>
-            <small>Analog Camera &amp; Film</small>
-        </span>
-    </a>
+<div class="sidebar-backdrop" data-close-sidebar></div>
+<aside class="sidebar" id="app-sidebar">
+    <div class="sidebar-head">
+        <a class="brand" href="<?= hal('beranda') ?>">
+            <span class="brand-logo"><?= icon('camera', 20) ?></span>
+            <span class="brand-text">
+                <strong>LOMOLAND</strong>
+                <small>Analog Camera &amp; Film</small>
+            </span>
+        </a>
+        <button type="button" class="icon-btn sidebar-close" data-close-sidebar aria-label="Tutup menu"><?= icon('x', 19) ?></button>
+    </div>
     <nav class="nav">
         <?php foreach ($menu as $key => [$label, $ic, $href]): ?>
             <a href="<?= $href ?>" class="nav-item <?= $active === $key ? 'active' : '' ?>">

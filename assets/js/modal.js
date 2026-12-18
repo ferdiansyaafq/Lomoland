@@ -133,7 +133,30 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Tutup modal
+    // Tutup modal & sidebar drawer
+    const sidebarEl = document.getElementById('app-sidebar');
+    const sidebarBackdrop = document.querySelector('.sidebar-backdrop');
+    const menuToggle = document.querySelector('[data-toggle-sidebar]');
+    const setSidebarOpen = (open) => {
+        if (!sidebarEl) return;
+        sidebarEl.classList.toggle('open', open);
+        sidebarBackdrop?.classList.toggle('open', open);
+        document.body.classList.toggle('nav-open', open);
+        menuToggle?.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    menuToggle?.addEventListener('click', () => {
+        setSidebarOpen(!sidebarEl?.classList.contains('open'));
+    });
+    document.querySelectorAll('[data-close-sidebar]').forEach((el) => {
+        el.addEventListener('click', () => setSidebarOpen(false));
+    });
+    sidebarEl?.querySelectorAll('.nav-item').forEach((link) => {
+        link.addEventListener('click', () => setSidebarOpen(false));
+    });
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 900) setSidebarOpen(false);
+    });
+
     document.querySelectorAll('.modal').forEach((m) => {
         m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('open'); });
     });
@@ -141,7 +164,10 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', () => btn.closest('.modal')?.classList.remove('open'));
     });
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') document.querySelectorAll('.modal.open').forEach((m) => m.classList.remove('open'));
+        if (e.key === 'Escape') {
+            document.querySelectorAll('.modal.open').forEach((m) => m.classList.remove('open'));
+            setSidebarOpen(false);
+        }
     });
 
     // Profil: Tambah & Ubah Alamat

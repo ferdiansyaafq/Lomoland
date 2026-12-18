@@ -1,12 +1,16 @@
 <?php $active = $active ?? ''; ?>
-<aside class="sidebar">
-    <a class="brand" href="<?= hal('admin_beranda') ?>">
-        <span class="brand-logo"><?= icon('camera', 20) ?></span>
-        <span class="brand-text">
-            <small>System Access</small>
-            <strong class="serif">LOMOLAND</strong>
-        </span>
-    </a>
+<div class="sidebar-backdrop" data-close-sidebar></div>
+<aside class="sidebar" id="app-sidebar">
+    <div class="sidebar-head">
+        <a class="brand" href="<?= hal('admin_beranda') ?>">
+            <span class="brand-logo"><?= icon('camera', 20) ?></span>
+            <span class="brand-text">
+                <small>System Access</small>
+                <strong class="serif">LOMOLAND</strong>
+            </span>
+        </a>
+        <button type="button" class="icon-btn sidebar-close" data-close-sidebar aria-label="Tutup menu"><?= icon('x', 19) ?></button>
+    </div>
     <div class="nav-label">NAVIGASI</div>
     <nav class="nav">
         <a href="<?= hal('admin_beranda') ?>" class="nav-item <?= $active === 'beranda' ? 'active' : '' ?>">

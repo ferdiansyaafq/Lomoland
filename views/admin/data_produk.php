@@ -32,7 +32,7 @@ $kelasStok = function ($stok) {
     </form>
 
     <div class="table-scroll">
-        <table class="table">
+        <table class="table table-responsive">
             <thead>
                 <tr>
                     <th>ID Produk</th>
@@ -57,17 +57,17 @@ $kelasStok = function ($stok) {
                     'gambar'      => $p['gambar'],
                 ]); ?>
                 <tr>
-                    <td class="fw-bold text-navy"><?= e($p['kode_produk']) ?></td>
-                    <td>
+                    <td class="fw-bold text-navy" data-label="ID Produk"><?= e($p['kode_produk']) ?></td>
+                    <td data-label="Produk">
                         <div class="product-cell">
                             <span class="thumb"><img src="<?= url($p['gambar']) ?>" alt=""></span>
                             <span class="fw-semibold text-navy"><?= e($p['nama_produk']) ?></span>
                         </div>
                     </td>
-                    <td class="center"><span class="pill pill-blue" title="<?= e($p['nama_kategori']) ?>"><?= e(kode_kategori($p['id_kategori'])) ?></span></td>
-                    <td class="center"><span class="pill <?= $kelasStok((int) $p['stok']) ?>"><?= (int) $p['stok'] ?></span></td>
-                    <td class="center fw-bold text-navy"><?= rupiah($p['harga'], false) ?></td>
-                    <td class="center">
+                    <td class="center" data-label="Kategori"><span class="pill pill-blue" title="<?= e($p['nama_kategori']) ?>"><?= e(kode_kategori($p['id_kategori'])) ?></span></td>
+                    <td class="center" data-label="Stok"><span class="pill <?= $kelasStok((int) $p['stok']) ?>"><?= (int) $p['stok'] ?></span></td>
+                    <td class="center fw-bold text-navy" data-label="Harga"><?= rupiah($p['harga'], false) ?></td>
+                    <td class="center" data-label="Aksi">
                         <div class="actions">
                             <button type="button" class="btn-xs btn-edit" data-open-edit='<?= e($json) ?>'><?= icon('edit', 13) ?> Update</button>
                             <form method="POST" action="<?= hal('admin_produk_proses') ?>" data-confirm="Hapus produk <?= e($p['nama_produk']) ?> (<?= e($p['kode_produk']) ?>)?">

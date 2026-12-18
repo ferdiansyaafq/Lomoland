@@ -21,7 +21,7 @@
         <span class="pill pill-blue">Omzet: <?= rupiah($trxStat['total_omzet'] ?? 0, false) ?></span>
     </div>
     <div class="table-scroll">
-        <table class="table">
+        <table class="table table-responsive">
             <thead>
                 <tr>
                     <th>Kode Transaksi</th>
@@ -38,12 +38,12 @@
             <?php endif; ?>
             <?php foreach ($recent as $r): ?>
                 <tr>
-                    <td class="fw-bold text-navy">#<?= e($r['kode_transaksi']) ?></td>
-                    <td class="fw-semibold text-navy"><?= e($r['nama_penerima']) ?></td>
-                    <td class="center"><span class="pill pill-blue"><?= e($r['nama_metode']) ?></span></td>
-                    <td class="center"><?= (int) $r['total_item'] ?> unit</td>
-                    <td class="center fw-bold text-navy"><?= rupiah($r['total'], false) ?></td>
-                    <td class="center"><span class="pill pill-green"><?= e($r['status_transaksi']) ?></span></td>
+                    <td class="fw-bold text-navy" data-label="Kode Transaksi">#<?= e($r['kode_transaksi']) ?></td>
+                    <td class="fw-semibold text-navy" data-label="Nama Penerima"><?= e($r['nama_penerima']) ?></td>
+                    <td class="center" data-label="Ekspedisi"><span class="pill pill-blue"><?= e($r['nama_metode']) ?></span></td>
+                    <td class="center" data-label="Total Item"><?= (int) $r['total_item'] ?> unit</td>
+                    <td class="center fw-bold text-navy" data-label="Total"><?= rupiah($r['total'], false) ?></td>
+                    <td class="center" data-label="Status"><span class="pill pill-green"><?= e($r['status_transaksi']) ?></span></td>
                 </tr>
             <?php endforeach; ?>
             </tbody>

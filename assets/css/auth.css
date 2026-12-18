@@ -117,6 +117,37 @@
 }
 
 @media (max-width: 900px) {
-    .auth { grid-template-columns: 1fr; }
-    .auth-side { display: none; }
+    .auth { grid-template-columns: 1fr; min-height: 100vh; align-content: start; }
+    .auth-side {
+        display: flex;
+        padding: 22px 20px 28px;
+        border-radius: 0 0 26px 26px;
+        box-shadow: 0 12px 30px rgba(11, 40, 111, 0.16);
+    }
+    .auth-brand .brand-logo { width: 40px; height: 40px; }
+    .auth-brand .brand-text strong { font-size: 17px; }
+    .auth-brand .brand-text small { font-size: 11.5px; }
+    .auth-headline, .auth-headline-sm { margin-top: 16px; font-size: 24px; line-height: 1.2; }
+    .auth-lead { margin-top: 8px; font-size: 13px; max-width: 100%; line-height: 1.5; }
+    .auth-hero, .auth-foot { display: none; }
+
+    .auth-panel { padding: 22px 20px 28px; justify-content: flex-start; }
+    .auth-version { position: static; align-self: flex-end; margin-bottom: 6px; font-size: 12px; }
+    .auth-form-wrap { max-width: 440px; margin: 0 auto; }
+    .auth-heading { gap: 12px; margin-bottom: 18px; }
+    .auth-heading-icon { width: 44px; height: 44px; }
+    .auth-title { font-size: 24px; }
+    .auth-sub { font-size: 13.5px; margin-bottom: 20px; }
+    .auth-panel .field { margin-bottom: 14px; }
+    .auth-panel .field label { font-size: 13px; margin-bottom: 6px; }
+    .auth-panel .input-icon input { padding: 13px 44px; font-size: 15px; }
+    .auth-panel .btn-lg { padding: 13px 20px; font-size: 15px; }
+    .auth-switch { margin-top: 18px; font-size: 13.5px; }
+    .auth-copy {
+        position: static;
+        margin-top: 24px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+    }
 }

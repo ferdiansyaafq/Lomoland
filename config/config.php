@@ -223,6 +223,7 @@ function icon($nama, $size = 18, $class = '') {
         'copy-plus'     => '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/><path d="M14.5 11.5v6M11.5 14.5h6"/>',
         'search'        => '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
         'image'         => '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
+        'menu'          => '<path d="M4 6h16M4 12h16M4 18h16"/>',
     ];
     $inner = $p[$nama] ?? '';
     return '<svg class="ic ' . e($class) . '" width="' . (int) $size . '" height="' . (int) $size . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $inner . '</svg>';
